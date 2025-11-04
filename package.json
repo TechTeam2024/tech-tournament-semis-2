@@ -8,5 +8,17 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": ""
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TechTeam2024/tech-tournament-semis-2.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/TechTeam2024/tech-tournament-semis-2/issues"
+  },
+  "homepage": "https://github.com/TechTeam2024/tech-tournament-semis-2#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
 }
